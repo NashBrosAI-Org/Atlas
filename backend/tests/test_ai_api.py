@@ -30,6 +30,7 @@ def test_summary_endpoint_and_status(monkeypatch, tmp_path):
 
     status = c.get("/api/ai/status").json()
     assert status["enabled"] is True
+    assert status["model"] == "claude-haiku-5-5"  # exact current ID, no date suffix
 
 
 def test_extract_contact_endpoint(monkeypatch, tmp_path):

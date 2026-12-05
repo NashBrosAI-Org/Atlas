@@ -30,7 +30,7 @@ class Settings(BaseSettings):
     backup_max_age_days: int = 7  # a backup older than this is "stale" (Plan 3d)
     ai_enabled: bool = False                                  # gates the AI UI; additive (rule #6)
     ai_use_fake: bool = True                                  # personal Mac builds against FakeAI
-    anthropic_model: str = "claude-haiku-4-5-20251001"
+    anthropic_model: str = "claude-haiku-5-5"  # exact ID, no date suffix (D49)
 
 
 def get_settings() -> Settings:
